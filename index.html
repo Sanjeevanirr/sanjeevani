@@ -3,9 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanjeevanirr Home Care | Expert Medical Care at Home</title>
+
+    <!-- SEO -->
+    <title>Sanjeevanirr Home Care | Nursing & Elderly Care Services in India</title>
+
+    <meta name="description"
+          content="Sanjeevanirr Home Care provides expert nursing care, elderly care, physiotherapy, ICU setup, and home healthcare services in India. 24/7 professional medical support at home.">
+
+    <meta name="keywords"
+          content="home care, nursing care, elderly care, physiotherapy, ICU at home, Rajasthan home healthcare, Sanjeevanirr">
+
+    <meta name="author" content="Sanjeevanirr Home Care">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sanjeevanirr Home Care">
+    <meta property="og:description"
+          content="Professional nursing and healthcare services at home in India.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Sanjeevanirr.png">
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#0078d4">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="Sanjeevanirr.png">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
     <style>
-        /* Global Variables & Reset */
         :root {
             --primary-blue: #0078d4;
             --accent-green: #7dc242;
@@ -16,7 +44,13 @@
             --white: #ffffff;
         }
 
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
 
         body {
             font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -27,7 +61,7 @@
             background-color: #fff;
         }
 
-        /* --- NAVIGATION --- */
+        /* HEADER */
         header {
             display: flex;
             justify-content: space-between;
@@ -40,7 +74,23 @@
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }
 
-        .logo { font-weight: bold; font-size: 1.4rem; color: var(--primary-blue); }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-name {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            text-transform: capitalize;
+        }
+
+        nav {
+            margin-left: auto; /* Pushes navigation menu to the right side next to CTAs */
+            margin-right: 40px;
+        }
 
         nav ul {
             list-style: none;
@@ -50,14 +100,23 @@
             padding: 0;
         }
 
-        nav a { 
-            text-decoration: none; 
-            color: var(--text-gray); 
-            font-size: 0.95rem; 
-            font-weight: 500;
+        nav a {
+            text-decoration: none;
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: 0.3s;
         }
 
-        .header-ctas { display: flex; gap: 12px; align-items: center; }
+        nav a:hover {
+            color: var(--primary-blue);
+        }
+
+        .header-ctas {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
 
         .btn-outline {
             border: 1px solid #ccc;
@@ -69,6 +128,12 @@
             transition: 0.3s;
         }
 
+        .btn-outline:hover {
+            background: var(--primary-blue);
+            color: white;
+            border-color: var(--primary-blue);
+        }
+
         .btn-whatsapp-small {
             background: var(--whatsapp-green);
             color: white;
@@ -78,7 +143,7 @@
             font-size: 0.9rem;
         }
 
-        /* --- HERO SECTION --- */
+        /* HERO */
         .hero {
             display: flex;
             padding: 80px 8%;
@@ -87,7 +152,9 @@
             background-color: #fff;
         }
 
-        .hero-content { flex: 1.2; }
+        .hero-content {
+            flex: 1.2;
+        }
 
         .label-green {
             color: var(--accent-green);
@@ -131,7 +198,7 @@
             margin-bottom: 35px;
         }
 
-        /* --- INQUIRY FORM (Right Side) --- */
+        /* FORM */
         .hero-form {
             flex: 0.8;
             background: var(--white);
@@ -141,13 +208,27 @@
             border-top: 5px solid var(--primary-blue);
         }
 
-        .hero-form h3 { margin-bottom: 20px; color: var(--primary-blue); }
+        .hero-form h3 {
+            margin-bottom: 20px;
+            color: var(--primary-blue);
+        }
 
-        .form-group { margin-bottom: 15px; text-align: left; }
-        label { display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 5px; }
-        input, select, textarea {
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        input,
+        select,
+        textarea {
             width: 100%;
-            padding: 10px;
+            padding: 12px;
             border: 1px solid #ddd;
             border-radius: 8px;
             font-family: inherit;
@@ -165,7 +246,7 @@
             margin-top: 10px;
         }
 
-        /* --- STATS BAR --- */
+        /* STATS */
         .stats-bar {
             background-color: var(--primary-blue);
             color: white;
@@ -178,27 +259,145 @@
         .stat-item .number {
             font-size: 2.8rem;
             font-weight: bold;
-            color: var(--accent-green);
+            color: var(--accent-white);
             display: block;
         }
 
-        .stat-item .desc { font-size: 0.85rem; opacity: 0.9; }
+        .stat-item .desc {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
 
-        /* --- CLINICAL CARE GRID --- */
-        .clinical-care { background-color: var(--bg-beige); padding: 100px 8%; }
-        .care-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 50px; }
-        .care-card { background: #fff; padding: 30px; border-radius: 18px; display: flex; gap: 20px; transition: 0.3s; }
-        .care-card:hover { transform: translateY(-5px); }
-        .icon-circle { background: var(--primary-blue); color: var(--accent-green); min-width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+        /* ABOUT */
+        .about-section {
+            padding: 80px 8%;
+            background-color: #fff;
+        }
 
-        /* --- FOOTER --- */
-        footer { background: #1e293b; padding: 80px 8% 40px; color: #cbd5e1; }
-        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 50px; }
-        .footer-logo { font-weight: bold; color: var(--white); font-size: 1.5rem; margin-bottom: 20px; }
-        .footer-links h4 { color: var(--white); margin-bottom: 20px; }
-        .footer-links ul { list-style: none; padding: 0; }
-        .footer-links li { margin-bottom: 10px; font-size: 0.9rem; }
-        
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            color: var(--text-gray);
+            font-size: 1.05rem;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .value-item {
+            background: var(--bg-beige);
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent-green);
+        }
+
+        .value-item h4 {
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        /* SERVICES */
+        .clinical-care {
+            background-color: var(--bg-beige);
+            padding: 100px 8%;
+        }
+
+        .clinical-care h2 {
+            color: var(--primary-blue);
+            font-size: 2.5rem;
+        }
+
+        .clinical-care h2 span {
+            color: var(--accent-green);
+        }
+
+        .care-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 50px;
+        }
+
+        .care-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 18px;
+            display: flex;
+            gap: 20px;
+            transition: 0.3s;
+        }
+
+        .care-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon-circle {
+            background: var(--primary-blue);
+            color: var(--accent-green);
+            min-width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1e293b;
+            padding: 80px 8% 40px;
+            color: #cbd5e1;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            font-weight: bold;
+            color: var(--white);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .footer-links h4 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* WHATSAPP */
         .whatsapp-float {
             position: fixed;
             bottom: 30px;
@@ -211,328 +410,356 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 30px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-            z-index: 2000;
+            font-size: 28px;
             text-decoration: none;
+            z-index: 2000;
         }
 
-        /* --- RESPONSIVENESS --- */
+        /* RESPONSIVE */
         @media (max-width: 1024px) {
-            .hero { flex-direction: column; text-align: center; }
-            .hero-description { margin: 0 auto 35px; }
-            .care-grid { grid-template-columns: 1fr 1fr; }
-            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-description {
+                margin: 0 auto 35px;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+
+            .care-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
         }
 
         @media (max-width: 768px) {
-            header nav { display: none; }
-            .stats-bar { grid-template-columns: 1fr 1fr; }
-            .care-grid { grid-template-columns: 1fr; }
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 5%;
+            }
+
+            nav {
+                width: 100%;
+                margin-left: 0;
+                margin-right: 0;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .header-ctas {
+                justify-content: center;
+                width: 100%;
+            }
+
+            .hero {
+                padding: 50px 5%;
+            }
+
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+
+            .stats-bar {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .care-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
-
-     <style>
-    /* --- ABOUT SECTION STYLES --- */
-    .about-section {
-        padding: 80px 8%;
-        background-color: #fff;
-    }
-
-    .about-container {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 80px;
-        align-items: center;
-    }
-
-    .about-content h2 {
-        font-size: 2.5rem;
-        color: var(--primary-blue);
-        margin-bottom: 20px;
-        line-height: 1.2;
-    }
-
-    .about-content p {
-        color: var(--text-gray);
-        font-size: 1.1rem;
-        margin-bottom: 20px;
-    }
-
-    .values-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 20px;
-    }
-
-    .value-item {
-        background: var(--bg-beige);
-        padding: 20px;
-        border-radius: 12px;
-        border-left: 4px solid var(--accent-green);
-    }
-
-    .value-item h4 {
-        color: var(--primary-blue);
-        margin-bottom: 10px;
-        font-size: 1.1rem;
-    }
-
-    .value-item p {
-        font-size: 0.9rem;
-        margin-bottom: 0;
-        color: #666;
-    }
-
-    @media (max-width: 992px) {
-        .about-container { grid-template-columns: 1fr; gap: 40px; }
-        .about-content h2 { font-size: 2rem; }
-    }
-</style>
-
-
 </head>
+
 <body>
 
-    <header>
-        <div class="logo">Sanjeevanirr</div>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#clinicalcare">Our Services</a></li>
-                <!-- <li><a href="#">Expertise</a></li>
-                <li><a href="#">Care Plans</a></li> -->
-                <li><a href="reviews.html" style="color: var(--primary-blue); font-weight: 700;">Reviews</a></li>
-                <li><a href="career.html" style="color: var(--accent-green); font-weight: 700;">Career</a></li> 
-            </ul>
-        </nav>
-        <div class="header-ctas">
-            <a href="tel:+919782678092" class="btn-outline">Call us</a>
-           <a href="https://wa.me/919782678092" 
-   target="_blank" 
-   class="btn-whatsapp-small">
-   WhatsApp
-</a>
-        </div>
-    </header>
+<header>
+    <div class="logo-container">
+        <img src="Sanjeevanirr40x40.png" alt="Sanjeevanirr Logo" class="site-logo">
+        <span class="logo-name">Sanjeevanirr home care</span>
+    </div>
 
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <div class="label-green">Premium Home Healthcare Services</div>
-            <h1>Experts Ke Saath, <span>Apno Ki Care.</span></h1>
-            <div class="location-badge">DELIVERING CARE AT YOUR DOORSTEP</div>
-            <p class="hero-description">Professional nursing, physiotherapy, and elderly care provided by certified experts in the comfort of your home.</p>
-            <div class="hero-actions">
-                <a href="tel:+910000000000" class="btn-outline">Call Support</a>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#clinicalcare">Services</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="career.html">Career</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-ctas">
+        <a href="tel:+919782678092" class="btn-outline">Call Us</a>
+
+        <a href="https://wa.me/919782678092"
+           target="_blank"
+           class="btn-whatsapp-small">
+            WhatsApp
+        </a>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="label-green">
+            Premium Home Healthcare Services
+        </div>
+
+        <h1>
+            Experts Ke Saath,
+            <span>Apno Ki Care.</span>
+        </h1>
+
+        <div class="location-badge">
+            DELIVERING CARE AT YOUR DOORSTEP
+        </div>
+
+        <p class="hero-description">
+            Professional nursing, physiotherapy,
+            and elderly care provided by certified experts
+            in the comfort of your home.
+        </p>
+    </div>
+
+    <div class="hero-form">
+        <h3>Request an Expert</h3>
+
+        <form action="https://formspree.io/f/maqkwaqy" method="POST">
+            <div class="form-group">
+                <label>Patient Name</label>
+                <input type="text" name="name" required>
             </div>
-        </div>
 
-        <div class="hero-form">
-            <h3>Request an Expert</h3>
-            <form action="https://formspree.io/f/maqkwaqy" method="POST">
-                <div class="form-group">
-                    <label>Patient Name</label>
-                    <input type="text" name="name" required>
-                </div>
-                <div class="form-group">
-                    <label>Mobile Number</label>
-                    <input type="tel" name="phone" required>
-                </div>
-                <div class="form-group">
-                    <label>Service Needed</label>
-                    <select name="service">
-                        <option>Home Nursing</option>
-                        <option>Elderly Care</option>
-                        <option>Physiotherapy</option>
-                        <option>ICU at Home</option>
-                    </select>
-                </div>
-                <button type="submit" class="btn-submit">Book Appointment</button>
-            </form>
-        </div>
-    </section>
+            <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="tel" name="phone" required>
+            </div>
 
-   
+            <div class="form-group">
+                <label>Service Needed</label>
+                <select name="service">
+                    <option>Home Nursing</option>
+                    <option>Elderly Care</option>
+                    <option>Physiotherapy</option>
+                    <option>ICU at Home</option>
+                </select>
+            </div>
 
+            <button type="submit" class="btn-submit">
+                Book Appointment
+            </button>
+        </form>
+    </div>
+</section>
 
-    <section class="stats-bar">
-        <div class="stat-item">
-            <span class="number">24/7</span>
-            <span class="desc">Medical monitoring and nursing support</span>
-        </div>
-        <div class="stat-item">
-            <span class="number">500+</span>
-            <span class="desc">Families served with expert home care</span>
-        </div>
-        <div class="stat-item">
-            <span class="number">100%</span>
-            <span class="desc">Verified & Certified Healthcare Professionals</span>
-        </div>
-        <div class="stat-item">
-            <span class="number">4.8★</span>
-            <span class="desc">Average rating for our bedside care</span>
-        </div>
-    </section>
+<section class="stats-bar">
+    <div class="stat-item">
+        <span class="number">24/7</span>
+        <span class="desc">Medical monitoring and nursing support</span>
+    </div>
 
+    <div class="stat-item">
+        <span class="number">1000+</span>
+        <span class="desc">Families served with expert home care</span>
+    </div>
 
-    <section class="about-section" id="about">
+    <div class="stat-item">
+        <span class="number">100%</span>
+        <span class="desc">Verified healthcare professionals</span>
+    </div>
+
+    <div class="stat-item">
+        <span class="number">4.8★</span>
+        <span class="desc">Average patient satisfaction rating</span>
+    </div>
+</section>
+
+<section class="about-section" id="about">
     <div class="about-container">
         <div class="about-content">
             <div class="label-green">Our Story</div>
-            <h2>Healing Happens Best <br><span>Where the Heart Is.</span></h2>
+
+            <h2>
+                Healing Happens Best
+                <span>Where the Heart Is.</span>
+            </h2>
+
             <p>
-                Sanjeevanirr Home Care was founded on a simple belief: that every individual deserves hospital-grade medical attention without losing the comfort, dignity, and warmth of their own home.
+                Sanjeevanirr Home Care delivers hospital-quality healthcare services directly to patients at home.
             </p>
+
             <p>
-                We aren't just a staffing agency; we are a clinical partner. By combining the expertise of veteran geriatricians with the compassion of certified nursing professionals, we bridge the gap between complex medical needs and daily emotional support.
+                Our certified nursing staff, physiotherapists, and elderly care experts ensure compassionate and professional support.
             </p>
         </div>
 
         <div class="values-grid">
             <div class="value-item">
                 <h4>Clinical Excellence</h4>
-                <p>Protocol-driven care led by experienced doctors and senior nurses.</p>
+                <p>Professional medical care with trained experts.</p>
             </div>
+
             <div class="value-item">
                 <h4>Compassion First</h4>
-                <p>Treating every patient like family, with patience and deep respect.</p>
+                <p>We treat every patient like family.</p>
             </div>
+
             <div class="value-item">
                 <h4>24/7 Vigilance</h4>
-                <p>Round-the-clock monitoring to ensure safety and peace of mind.</p>
+                <p>Round-the-clock patient monitoring and support.</p>
             </div>
+
             <div class="value-item">
                 <h4>Integrity</h4>
-                <p>Transparent billing and 100% verified, background-checked staff.</p>
+                <p>Transparent care with verified professionals.</p>
             </div>
         </div>
     </div>
 </section>
-    <section class="clinical-care" id="clinicalcare">
-        <div class="label-green">Our Expert Services</div>
-        <h2>Clinical care, <span>tailored to your home.</span></h2>
-        
-        <div class="care-grid">
-            <div class="care-card"><div class="icon-circle">+</div><div><h3>Nursing Care</h3><p>Post-op and chronic illness support.</p></div></div>
-            <div class="care-card"><div class="icon-circle">≡</div><div><h3>Elderly Care</h3><p>Dedicated assistance for senior citizens.</p></div></div>
-            <div class="care-card"><div class="icon-circle">●</div><div><h3>ICU at Home</h3><p>Critical care setup with advanced equipment.</p></div></div>
-            <div class="care-card"><div class="icon-circle">🛡</div><div><h3>Physiotherapy</h3><p>Recovery and mobility sessions at home.</p></div></div>
-            <div class="care-card"><div class="icon-circle">♥</div><div><h3>Palliative Care</h3><p>Compassionate end-of-life support.</p></div></div>
-            <div class="care-card"><div class="icon-circle">🕒</div><div><h3>Respite Care</h3><p>Temporary relief for family caregivers.</p></div></div>
-        </div>
-    </section>
 
-     
+<section class="clinical-care" id="clinicalcare">
+    <div class="label-green">Our Expert Services</div>
 
-    <footer>
-        <div class="footer-grid">
+    <h2>
+        Clinical care,
+        <span>tailored to your home.</span>
+    </h2>
+
+    <div class="care-grid">
+        <div class="care-card">
+            <div class="icon-circle">+</div>
             <div>
-                <div class="footer-logo">Sanjeevanirr</div>
-                <p style="font-size: 0.9rem;">World-class healthcare expertise delivered in the comfort of your home.</p>
-
-         
-                <p style="font-size: 0.8rem;">All our staff undergo rigorous background checks and medical training.</p>
-            
+                <h3>Nursing Care</h3>
+                <p>Post-op and chronic illness support.</p>
             </div>
-            
-            <div class="footer-links">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="#home" style="color: inherit; text-decoration: none;">Home</a></li>
-                    <li><a href="#about" style="color: inherit; text-decoration: none;">About Us</a></li>
-                    <li><a href="career.html" style="color: inherit; text-decoration: none;">Join Team</a></li>
-                    <li><a href="reviews.html" style="color: inherit; text-decoration: none;">Patient Reviews</a></li>
-                </ul>
+        </div>
+
+        <div class="care-card">
+            <div class="icon-circle">≡</div>
+            <div>
+                <h3>Elderly Care</h3>
+                <p>Dedicated assistance for senior citizens.</p>
             </div>
+        </div>
 
-            <div class="footer-links">
-                <h4>Contact Info</h4>
-                <ul>
-                    <li>📞 +91 9782678092</li>
-                    <li>📧 sanjeevanirrhomecare@gmail.com</li>
-                    <li>📍 Rajasthan, India</li>
-                </ul>
+        <div class="care-card">
+            <div class="icon-circle">●</div>
+            <div>
+                <h3>ICU at Home</h3>
+                <p>Critical care setup with advanced equipment.</p>
             </div>
- <!-- Font Awesome CDN -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+        </div>
 
-<div class="footer-links">
-    <h4>Follow Our Care</h4>
+        <div class="care-card">
+            <div class="icon-circle">🛡</div>
+            <div>
+                <h3>Physiotherapy</h3>
+                <p>Recovery and mobility sessions at home.</p>
+            </div>
+        </div>
 
-    <div style="display: flex; gap: 15px; margin-top: 10px;">
+        <div class="care-card">
+            <div class="icon-circle">♥</div>
+            <div>
+                <h3>Palliative Care</h3>
+                <p>Compassionate end-of-life support.</p>
+            </div>
+        </div>
 
-        <!-- Facebook -->
-        <a href="https://www.instagram.com/sanjeevanirrhomecare"
-           target="_blank"
-           style="text-decoration: none;
-                  background: #3b5998;
-                  color: white;
-                  width: 40px;
-                  height: 40px;
-                  display: flex;
-                  align-items: center;
-                  justify-content: center;
-                  border-radius: 50%;
-                  font-size: 18px;
-                  transition: 0.3s;">
-            <i class="fab fa-facebook-f"></i>
-        </a>
+        <div class="care-card">
+            <div class="icon-circle">🕒</div>
+            <div>
+                <h3>Respite Care</h3>
+                <p>Temporary relief for family caregivers.</p>
+            </div>
+        </div>
+    </div>
+</section>
 
-        <!-- Instagram -->
-        <a href="https://www.instagram.com/sanjeevanirrhomecare"
-           target="_blank"
-           style="text-decoration: none;
-                  background: #e4405f;
-                  color: white;
-                  width: 40px;
-                  height: 40px;
-                  display: flex;
-                  align-items: center;
-                  justify-content: center;
-                  border-radius: 50%;
-                  font-size: 18px;
-                  transition: 0.3s;">
-            <i class="fab fa-instagram"></i>
-        </a>
+<footer>
+    <div class="footer-grid">
+        <div>
+            <div class="footer-logo">
+                Sanjeevanirr
+            </div>
+            <p>
+                World-class healthcare expertise delivered in the comfort of your home.
+            </p>
+        </div>
 
-        <!-- YouTube -->
-        <a href="https://www.instagram.com/sanjeevanirrhomecare"
-           target="_blank"
-           style="text-decoration: none;
-                  background: #cd201f;
-                  color: white;
-                  width: 40px;
-                  height: 40px;
-                  display: flex;
-                  align-items: center;
-                  justify-content: center;
-                  border-radius: 50%;
-                  font-size: 18px;
-                  transition: 0.3s;">
-            <i class="fab fa-youtube"></i>
-        </a>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="career.html">Career</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+        </div>
 
-        
-         
+        <div class="footer-links">
+            <h4>Contact Info</h4>
+            <ul>
+                <li>📞 +91 9782678092, 8003480199</li>
+                <li>📧 Sanjeevanirrhomecare@gmail.com</li>
+                <li>📍 Suratgarh, Rajasthan, India</li>
+            </ul>
+        </div>
 
+        <div class="footer-links">
+            <h4>Follow Us</h4>
+            <div style="display:flex; gap:15px; margin-top:15px;">
+                <a href="https://www.instagram.com/sanjeevanirrhomecare"
+                   target="_blank"
+                   style="background:#e4405f;color:white;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/"
+                   target="_blank"
+                   style="background:#1877f2;color:white;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.youtube.com/"
+                   target="_blank"
+                   style="background:#ff0000;color:white;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
     </div>
 
-    <p style="font-size: 0.75rem; margin-top: 15px; color: #94a3b8;">
-        Follow us for health tips & nursing updates.
-    </p>
-</div>
-        </div>
+    <div style="text-align:center; border-top:1px solid #334155; padding-top:20px; font-size:0.85rem;">
+        © 2026 Sanjeevanirr Home Care. All rights reserved.
+    </div>
+</footer>
 
-         
-        
-        <div style="text-align: center; font-size: 0.8rem; border-top: 1px solid #334155; padding-top: 20px; margin-top: 20px;">
-            &copy; 2026 Sanjeevanirr Home Care. All rights reserved.
-        </div>
-    </footer>
+<a href="https://wa.me/919782678092"
+   class="whatsapp-float"
+   target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
 
-    <a href="https://wa.me/919782678092" class="whatsapp-float">W</a>
-
-    
 </body>
 </html>
