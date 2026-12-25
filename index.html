@@ -33,19 +33,6 @@
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
 
-          
-    
-
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J6RMCHFKKW"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-J6RMCHFKKW');
-</script>
-
     <style>
         :root {
             --primary-blue: #0078d4;
@@ -155,6 +142,69 @@
             text-decoration: none;
             font-size: 0.9rem;
         }
+
+        /* FOUNDER */
+        .founder-section {
+            padding: 80px 8%;
+            background-color: var(--bg-beige);
+        }
+
+        .founder-container {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .founder-photo {
+            width: 100%;
+            max-width: 380px;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+            border-top: 5px solid var(--accent-green);
+            background-color: var(--light-blue-tag);
+        }
+
+        .founder-content h2 {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin: 0 0 8px;
+        }
+
+        .founder-role {
+            color: var(--accent-green);
+            font-weight: 700;
+            font-size: 1.05rem;
+            margin: 0 0 18px;
+        }
+
+        .founder-content p {
+            color: var(--text-gray);
+            font-size: 1.05rem;
+        }
+
+        .founder-highlights {
+            list-style: none;
+            padding: 0;
+            margin: 22px 0 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .founder-highlights li {
+            background: #fff;
+            padding: 14px 16px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary-blue);
+            font-weight: 600;
+            color: #333;
+        }
+
 
         /* HERO */
         .hero {
@@ -544,8 +594,7 @@
         </h1>
 
         <div class="location-badge">
-            DELIVERING CARE AT YOUR DOORSTEP
-        </div>
+            SERVING SURATGARH & NEARBY AREAS, RAJASTHAN        </div>
 
         <p class="hero-description">
             Professional nursing, physiotherapy,
@@ -646,6 +695,41 @@
                 <h4>Integrity</h4>
                 <p>Transparent care with verified professionals.</p>
             </div>
+        </div>
+    </div>
+</section>
+
+<section class="founder-section" id="founder">
+    <div class="founder-container">
+        <img src="naveen-tiwari.jpg"
+             alt="Naveen Tiwari, founder of RR Sanjeevani Home Care, Suratgarh"
+             class="founder-photo">
+
+        <div class="founder-content">
+            <div class="label-green">Meet Our Founder</div>
+
+            <h2>Naveen Tiwari</h2>
+
+            <p class="founder-role">Staff Nurse  ICU Critical Care In-charge</p>
+
+            <p>
+                Naveen Tiwari has 10 years of experience as an ICU Critical Care
+                In-charge, with hands-on expertise in ventilator care, critical
+                care and central line management.
+            </p>
+
+            <p>
+                For the last 9 years, he has been running RR Sanjeevani Home Care
+                in Suratgarh, bringing hospital-quality nursing and critical care
+                to patients in the comfort of their own homes.
+            </p>
+
+            <ul class="founder-highlights">
+                <li>10 Years ICU Critical Care</li>
+                <li>Ventilator  BiPAP Expertise</li>
+                <li>Central Line Care</li>
+                <li>9 Years Serving Suratgarh</li>
+            </ul>
         </div>
     </div>
 </section>
